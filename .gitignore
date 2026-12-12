@@ -1,0 +1,13 @@
+# outputs of the run scripts
+results_tg/
+results_kh/
+results_sens/
+results_large/
+logs/
+quick/
+*.pt
+
+# Python and system files
+__pycache__/
+*.pyc
+.DS_Store

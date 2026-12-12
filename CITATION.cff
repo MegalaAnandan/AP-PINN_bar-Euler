@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or the data, please cite the paper below."
+title: "Code and data for: Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime"
+authors:
+  - family-names: Anandan
+    given-names: Megala
+    orcid: "https://orcid.org/0000-0003-4631-3996"
+license: MIT
+date-released: 2026-12-12
+preferred-citation:
+  type: article
+  title: "Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime"
+  authors:
+    - family-names: Anandan
+      given-names: Megala
+      orcid: "https://orcid.org/0000-0003-4631-3996"
+  year: 2026
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/2612.06590"
+  doi: "10.48550/arXiv.2612.06590"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.06590"

@@ -1,0 +1,4 @@
+# Tested with Python 3.8.8, torch 2.2.2, numpy 1.21.2, h5py 2.10.0
+torch>=2.2
+numpy>=1.21
+h5py>=2.10
